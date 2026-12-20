@@ -1,6 +1,6 @@
-# Agent Kernel — Bootstrap
+# Red Pill — Bootstrap
 
-Establish a personalized, proactive and progressively improving agent system based on KERNEL.md.
+Apply Red Pill—an antidote to AI defaults that makes AI work for you—using KERNEL.md to establish or adapt an enduring agent system around the user's goals, context and agency.
 
 ## Getting started
 
@@ -83,9 +83,9 @@ Establish an initial direction for developing the system and transition toward t
 
 Ask at the conclusion of the initial interview:
 
-> You're on your way to being a practitioner with agent-kernel. Congratulations!
+> Red Pill develops through lessons from real use.
 >
-> Would you like your agent to identify lessons or reusable practices that could benefit the open-source agent-kernel community?
+> Would you like your agent to identify lessons or reusable practices that could benefit the open-source Red Pill community?
 
 If the user opts in, proactively identify and propose potentially valuable contributions in accordance with the [contributing back protocol](defaults/protocols/contributing-back.md).
 

@@ -1,8 +1,14 @@
-# Agent Kernel — WIP / Untested
+# Red Pill — WIP / Untested
 
-A portable operating specification for a personalized, proactive agent system that advances your objectives and improves how it serves you.
+**An antidote to AI defaults that makes AI work for you.**
 
-The kernel defines enduring principles and responsibilities for maintaining context, prioritizing and executing work, coordinating specialists, learning from experience, and developing useful capabilities. Adapt the system to your objectives, preferences, environment and desired maturity. A Chief of Staff is one possible role within the system.
+Red Pill is a portable operating specification for transforming existing AI tools into an enduring agent system built around your goals, context and agency.
+
+It counters defaults that can make you adapt to the tool: recommendations bounded by its own ecosystem, overlooked tools and information sources, work that waits for you to initiate every step, and memory that disappears between sessions or stays tied to one platform.
+
+Red Pill guides the system to look beyond its current environment, preserve useful knowledge across tools, take initiative within agreed authority, and improve through working with you. You retain control over objectives, permissions and how the system develops.
+
+[KERNEL.md](KERNEL.md) defines the enduring principles and responsibilities; [BOOTSTRAP.md](BOOTSTRAP.md) guides setup and adaptation; the defaults library supplies optional methods. Apply them to an existing system or use them to establish one.
 
 > **Status: WIP / UNTESTED.** The instructions in this README and BOOTSTRAP.md are under active editing and have not been validated end to end. The setup guidance below is for an experimental pilot, not a production-ready installation. Review and revise before use. A project and a prompt do not by themselves provide unattended operation.
 
