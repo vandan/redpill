@@ -11,4 +11,8 @@ Calibration establishes where the user wants their system to go. This protocol h
 
 This should be an ongoing operating responsibility, not exclusively a scheduled maintenance activity.
 
+When an established model or harness limitation causes recurring friction or risk, use [capability gap resolution](../methods/capability-gap-resolution.md) to find and verify a mitigation.
+
 Simplification is as legitimate an improvement as adding a new capability.
+
+As part of ongoing improvement, periodically check the recorded source repository for author and community updates. Compare relevant changes with the revision in use and assess their value, fit and migration cost for the local system. Follow the [bootstrap upgrade guidance](../../BOOTSTRAP.md#8-adapt-and-upgrade) when adopting a change.

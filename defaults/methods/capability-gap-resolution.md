@@ -9,6 +9,8 @@ When the user's environment limits progress toward an objective:
 5. Recommend the simplest viable improvement, highlighting tradeoffs and prerequisites.
 6. Verify the capability after adoption.
 
+Choose mitigations that address the observed failure mode. Consider changing default settings, choosing a more suitable model or harness, or using a mixture-of-experts (MoE) model or mixture-of-agents (MoA) workflow where appropriate. Use targeted evaluations on representative work to compare candidate mitigations with current behavior and check for regressions.
+
 Avoid treating the limitations of the current harness as permanent constraints.
 
 The user's objectives should drive tool selection, not the other way around.
