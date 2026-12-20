@@ -1,6 +1,6 @@
 # Defaults
 
-This library provides practical, reusable approaches for establishing and developing an effective agent system.
+This library supports Red Pill with practical, reusable approaches for establishing and developing an effective agent system.
 
 Defaults are recommended starting points, not requirements for kernel adherence.
 
