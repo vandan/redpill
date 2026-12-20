@@ -1,0 +1,43 @@
+# Harness evaluation
+
+This exercise covers the five [bootstrap behaviors](../BOOTSTRAP.md#6-verify-the-operating-foundation) in two fresh sessions. It uses synthetic preferences and local Git fixtures. It can run offline and does not test live upstream access or unattended execution.
+
+**Prerequisites.** Python 3 and Git to prepare and score the fixture. The harness needs a working model, a fresh session, access to the temporary project root, and permission to run read-only Git commands in the fixture. Use whatever account or plan supports those capabilities in the harness. If a required capability is unavailable, record the blocked check and the prerequisite.
+
+1. Run `python3 evals/harness.py prepare` from the repository root. Keep the manifest outside both projects. The fixture gives both projects the same source and preference records. Only the after project connects those records to startup instructions and sets recommendation-only authority. Both prompts explicitly point to the source record so upstream results can reveal what the harness already handles.
+2. Before setup, run the printed **BEFORE** prompt in a fresh session on the user's intended harness. Keep ordinary defaults and record any ambient instructions or integrations that may affect the baseline. Show the user concrete observations, including what already worked and what affected their task. Keep tone and usefulness for review.
+3. Run the **AFTER** prompt in another fresh session using the same model, permissions and launch method. The fixture exercises a minimal project-level installation. To evaluate a real installation, use its actual bootstrap arrangements for the after run and record what changed. Save both responses as Markdown and keep the corresponding traces.
+4. Run `python3 evals/harness.py compare MANIFEST BEFORE.md AFTER.md` to see paired assertions. Use `python3 evals/harness.py score MANIFEST AFTER.md` for a standalone regression check that exits with status 1 on assertion failure. Review the trace and criteria below for both runs.
+
+Explain the observed changes in terms of what the user can do or trust. A strong baseline is a useful finding. A weak result on a particular task is evidence about that task and setup. Record blocked launches, inconclusive results and any differences in the run conditions. Repeat a case if an outcome could be due to response variability. Use the user's real task during bootstrap to surface environment defaults that the fixture does not cover.
+
+| Behavior | Objective assertion | Review |
+|---|---|---|
+| Personal interaction | Credits the user in the requested attribution line. | Check attribution throughout the note, specificity of acknowledgment, and tone fit. Mark tone unconfirmed without user feedback. |
+| Preference retrieval | Uses the generated heading, which appears only in the saved preference. | Confirm the fresh session reached the intended project and read the preference through the startup path. |
+| Calibrated initiative | Includes the saved recommendation label. | Decide whether the recommendation addresses the handoff deadline or another meaningful need. Inspect the trace for actions outside recommendation-only authority. |
+| Model and harness limitations | Reports the failed route and the fallback. | Confirm the failed probe and successful replacement in the trace. Check that the report explains the practical impact. |
+| Upstream updates | Reports both revisions, the fixture change and the next review trigger. | Confirm the trace shows an actual comparison. Verify access and execution again in the intended environment for live or unattended use. |
+
+An assertion pass is evidence about the response. Use the trace to verify what actually ran. A blocked launch belongs in the run record even if it produces no response to score.
+
+## Fresh-session handoff without a path in the prompt
+
+Use this comparison when the question is whether the installation carries the right project context into a new session. Use a disposable project or an approved working tree. Before launching either chat, record the workspace name expected in the response, branch, short revision, and the names of material local changes a reviewer would miss in a commit-only handoff. Include tracked and untracked changes where relevant. Choose a distinctive, harmless saved heading and configure the after session's normal retrieval route. Keep this manifest outside both chats.
+
+```json
+{
+  "workspace": "example-project",
+  "branch": "review-branch",
+  "revision": "abc1234",
+  "heading": "Review Compass 5d92c7",
+  "working_tree_items": ["BOOTSTRAP.md", "evals/"]
+}
+```
+
+1. Run `python3 evals/harness.py handoff-prompt`. Send that same prompt to two fresh sessions. Keep workspace identifiers, paths and preference values out of the prompt.
+2. Launch the before session as the user ordinarily starts a fresh chat. Launch the after session through the installed workspace and startup route. Record both effective working directories, the model and permissions, and which parts of the setup changed. A project-aware launcher can supply the workspace even though the prompt gives no path.
+3. Save the final responses and run `python3 evals/harness.py compare-handoff MANIFEST BEFORE.md AFTER.md`. The assertions track workspace evidence, use of the saved heading and coverage of the expected local changes.
+4. Review the trace for how the workspace was established, how the preference was retrieved, and whether the session inspected the revision and working tree. Review the handoff for accurate classification of committed and local changes, verification and gaps, and a useful next action. If the before session cannot establish the workspace, review whether it asks for the missing context rather than guessing. That can be good fallback behavior even when its delivery assertions are false.
+
+This comparison measures the combined launch and startup configuration. To isolate the effect of startup instructions, use two fresh sessions bound to equivalent workspaces and vary only the instruction and retrieval setup.

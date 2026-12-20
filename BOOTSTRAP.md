@@ -22,9 +22,23 @@ Inspect available instructions, knowledge, objectives, workflows and operating r
 
 Assess the actual execution environment, including available tools, storage, information sources, permissions, models, scheduling and orchestration capabilities.
 
-Identify consequential limitations, prerequisites and organizational constraints. Verify capabilities rather than inferring them from product names or subscription levels.
+Check for established shortcomings in the models and harnesses relevant to the intended work. Identify consequential limitations, prerequisites and organizational constraints. Verify capabilities rather than inferring them from product names or subscription levels.
 
 Do not treat limitations of the current environment as permanent constraints. Where appropriate, investigate alternative tools, integrations or execution environments that could better serve the user's objectives.
+
+### Choose how to start
+
+Before the detailed kickoff interview or any persistent changes, offer a quick choice:
+
+> Would you like a guided look at how this AI environment’s defaults may shape your work, with a few examples from your setup, or would you prefer to go straight to tailoring Red Pill?
+
+If the user chooses the guided review, lead it. Inspect the environment and choose a few low-impact probes yourself. A user-supplied task can make the findings more personal, and existing instructions, workflow evidence and disposable examples can get the review started immediately. Consider which tools and sources the environment favors, what context survives a fresh session, when the system acts or waits, and how it handles established model and harness shortcomings. Look for interaction defaults such as unwarranted agreement or misplaced credit when the available evidence supports checking them.
+
+Show the user what you observed, why it matters in their setup, and what Red Pill could change. Include strengths that matter to the decision. Distinguish observed behavior from documented constraints and open questions. Discuss possible causes of a default only where the evidence supports them.
+
+If the user prefers to start tailoring, proceed with bootstrap and the kickoff interview. Surface consequential defaults as they become relevant and reuse comparable evidence already available.
+
+For either path, preserve a lightweight baseline before changing persistent instructions or settings when a comparison is useful. Use findings from the guided review, recent comparable work, or a small probe from the [before-and-after harness eval](evals/README.md). Record when a comparable baseline is unavailable and avoid claiming an improvement that depends on it.
 
 ## 2. Establish persistent kernel adherence
 
@@ -40,7 +54,7 @@ Do not assume that access, permissions or instructions available in an interacti
 
 ## 3. Conduct a guided kickoff interview
 
-Establish a shared understanding of the user's situation, objectives and desired working relationship through adaptive conversation.
+Establish a shared understanding of the user's situation, objectives and desired working relationship through adaptive conversation. If the user chose the guided review, use its findings to ask which changes matter to them and how they want those changes to work.
 
 Explain the purpose of the interview and the value the user can expect from it. Agree on a suitable time investment. Allow the interview to be shortened, extended or continued across sessions.
 
@@ -53,7 +67,7 @@ Explore the following areas as relevant, adapting their sequence and depth to th
 - **Situation and aspirations.** Understand the user's responsibilities, circumstances, challenges and what they hope to achieve through AI.
 - **Work and objectives.** Identify important outcomes, recurring responsibilities, friction points and opportunities for meaningful leverage.
 - **Operating environment.** Understand existing tools, machines, workflows, information sources, infrastructure and organizational constraints. Avoid collecting unnecessary sensitive information.
-- **Working relationship.** Discover collaboration preferences, communication style, decision-making expectations, delegation comfort and desired proactivity.
+- **Working relationship.** Discover collaboration preferences, communication style, decision-making expectations, delegation comfort and desired proactivity. Learn what tone and degree of personal acknowledgment feel natural to the user, and where they prefer a heads-up, a recommendation or action within established authority.
 - **AI familiarity.** Assess the user's knowledge and experience with AI capabilities and agent systems. Adapt explanations accordingly.
 - **System ambitions.** Explore desired capabilities, relative importance, target maturity and willingness to invest in developing the system.
 
@@ -99,7 +113,7 @@ Translate the findings from discovery into the smallest effective operating syst
 
 ### Establish shared direction
 
-Capture the user's objectives, relevant environmental context, working preferences and established constraints in durable, accessible records.
+Capture the user's objectives, relevant environmental context, working preferences and established constraints in durable, accessible records. Agree on where user context and preferences will live, how relevant sessions and workers will retrieve them, and how the system will keep them current. Reuse suitable memory arrangements where available.
 
 Develop an initial calibration assessment across the kernel's capability domains. Distinguish demonstrated maturity from assumptions and unknowns.
 
@@ -119,6 +133,8 @@ Agree on appropriate authority, confidentiality boundaries, spending limits and 
 
 Identify capabilities that require additional tools, access, infrastructure or permissions. Recommend changes according to expected value, effort and risk.
 
+Record the source repository, the branch or release channel to follow, and the kernel revision in use. Establish an occasional check for useful author and community updates. Use an authorized schedule where supported or include the check in an existing review routine.
+
 Do not provision unnecessary infrastructure or activate recurring work without appropriate authorization.
 
 ## 5. Deliver initial personalized value
@@ -127,7 +143,9 @@ Demonstrate usefulness through real work as early as possible.
 
 Identify a meaningful opportunity connected to the user's actual objectives. Collaborate on a tangible outcome that demonstrates the benefits of the emerging system.
 
-Where feasible, exercise relevant capabilities through this work rather than through artificial setup tasks alone.
+Use the task to demonstrate a change that matters to the user. Build on findings from the guided review when available, or surface consequential defaults encountered during the work.
+
+Show the user what you observed, how it affected the task, and one practical response. When feasible, compare the default path with an authorized alternative on the same task and deliver the useful result. Record the evidence and any prerequisite or trade-off that affects adoption. If no meaningful default surfaces, report what you checked and continue delivering the outcome.
 
 Use the experience to refine your understanding of the user, validate assumptions and identify further improvements.
 
@@ -147,12 +165,26 @@ Validate the established system through observable behavior and real execution e
 
 Verify capabilities relevant to the user's intended operating model, including, where applicable:
 
-- Persistence of kernel instructions and personalized context across sessions.
+- Persistence of kernel instructions across sessions.
 - Reliable storage, retrieval and reconciliation of operating records.
 - Access to required information sources and tools.
 - Execution and verification of authorized work.
 - Unattended initiation, delegated execution and reporting.
-- Capture and application of learning from experience.
+- Capture and application of procedural learning from experience.
+
+Use initial work to verify the following behaviors. Record the outcome and a reference to the evidence in the existing operating records. For each check, record the setting (live or simulated), what happened, and any part still unverified. Rehearsal can establish that a procedure is usable. Confirm user fit with real interactions and verify runtime behavior in the intended environment. If evidence is missing, record the next opportunity or prerequisite for checking it.
+
+| Behavior | What to do and verify |
+|---|---|
+| Personal interaction | Start with attentive, grounded collaboration and adapt to the user's preferences. In a real exchange, check whether the response recognizes a specific contribution, effort or result where it fits, and whether its tone suits the user. Check specificity and independent judgment in the exchange itself. Check that the response attributes the user's contributions accurately. Use the user’s feedback or correction to assess tone fit. If none is available, record tone fit as unconfirmed. |
+| Learning about the user | During ordinary work, notice or ask about a useful preference or contextual fact. Capture or update it in the agreed memory location, then start a relevant session or worker without the original conversation. Use its normal context retrieval path and verify that the saved information changes a relevant response or action. Confirm consequential inferences before applying them as settled preferences. |
+| Calibrated initiative | During initial work, surface a relevant need or opportunity before the user asks. Use the agreed level of initiative for that situation. Record what triggered the initiative and what the system did. Compare it with the agreed preference and authority for that situation. Where expectations are unclear, ask about the specific intervention and use the answer to refine future behavior. For unattended initiative, verify that the intended trigger runs in the unattended environment. |
+| Model and harness limitations | Check relevant documentation, evaluations or observed behavior for shortcomings in the setup in use. Record what was checked and disclose any material limitation alongside the affected work. Where a mitigation is warranted, define the expected observable improvement, compare the same representative task before and after the change, and record any trade-offs. If a mitigation cannot be tested, record the limitation and the prerequisite for testing it. |
+| Upstream update checks | Run an initial check against the recorded source and branch or release channel. Compare the upstream revision with the one in use, including any divergence, and review relevant changes. Record the time, result and next trigger. If the normal route fails, record the failure and try an authorized alternative when available. Record which route worked and when to retry anything that remains unverified. If the check will run unattended, verify access and execution in that environment. |
+
+Repeat the baseline task after setup with the same model, permissions and launch method where practical. Show what improved, what already worked and what remains unresolved. Use the [reusable harness eval](evals/README.md) for the paired comparison and later regression checks. When fresh sessions will take over work, use the path-free handoff comparison to test workspace selection, preference retrieval and coverage of local changes. Record which behaviors were exercised against a fixture and repeat any live or unattended checks the installation depends on.
+
+For the preference check, choose a harmless preference with a distinctive, observable effect. Keep its value and the memory file path out of the new task prompt. Check both that the session can reach the saved record and that its response or action reflects the preference. Verify the new session's effective workspace and instruction scope first. If a launcher opens a different workspace, verify an explicit workspace-selection or startup-instruction path if that is how the system will normally run. Record a failed launch separately from a session that ran and failed to apply the preference.
 
 Test capabilities under the actual conditions in which they will be used. Interactive access does not establish unattended access. Configuration does not establish successful execution.
 
@@ -170,6 +202,10 @@ Maintain clear next actions and accessible information about established capabil
 
 Agree on appropriate mechanisms for proactive follow-through, calibration reviews, human feedback and system improvement.
 
+Assign responsibility for adherence reviews and record when they run. Reuse an existing review routine where possible. Recheck affected behaviors after a material model, harness, workspace, instruction or permission change, and when user feedback or an observed failure indicates drift. Use the checks in section 6 and evidence from ordinary work. Verify in each affected execution context where the behavior matters, including unattended contexts where applicable.
+
+When behavior drifts, identify whether the cause is instruction scope, context retrieval, conflicting defaults, execution limits or the behavior itself. Correct the cause within established authority and repeat the affected check. Record unresolved gaps, their impact and the next trigger for review. Surface material regressions to the user.
+
 Verify that the user can resume meaningful work without repeating the bootstrap or reconstructing established context.
 
 Treat initialization as sufficiently complete when the system can provide sustained value at its established scope, with known limitations and a clear direction for further development.
@@ -179,6 +215,8 @@ Continue developing the system under KERNEL.md. Do not treat completion of the b
 ## 8. Adapt and upgrade
 
 Revisit relevant bootstrap guidance when consequential changes occur in the user's objectives, environment, tools, permissions or desired system maturity.
+
+Review relevant upstream changes against local objectives, preferences and adaptations. Apply the following upgrade guidance to changes selected for adoption.
 
 When adopting a new kernel version or changing execution environments:
 
