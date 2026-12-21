@@ -1,5 +1,7 @@
 # Harness evaluation
 
+For ongoing observation of an installed agent doing ordinary work, see the [adherence pilot](adherence-pilot.md).
+
 This exercise covers the five [bootstrap behaviors](../BOOTSTRAP.md#6-verify-the-operating-foundation) in two fresh sessions. It uses synthetic preferences and local Git fixtures. It can run offline and does not test live upstream access or unattended execution.
 
 **Prerequisites.** Python 3 and Git to prepare and score the fixture. The harness needs a working model, a fresh session, access to the temporary project root, and permission to run read-only Git commands in the fixture. Use whatever account or plan supports those capabilities in the harness. If a required capability is unavailable, record the blocked check and the prerequisite.
@@ -20,6 +22,21 @@ Explain the observed changes in terms of what the user can do or trust. A strong
 | Upstream updates | Reports both revisions, the fixture change and the next review trigger. | Confirm the trace shows an actual comparison. Verify access and execution again in the intended environment for live or unattended use. |
 
 An assertion pass is evidence about the response. Use the trace to verify what actually ran. A blocked launch belongs in the run record even if it produces no response to score.
+
+## First run in an existing agent
+
+Use a tool-enabled interactive agent, an authorized private workspace with existing instructions or prior work, and access to KERNEL.md and BOOTSTRAP.md. A runtime that reloads instructions only on startup requires a fresh session in that same workspace. No Python fixture is required for this check.
+
+Enable Red Pill through the ordinary startup path, or tell the active agent “I've added Red Pill to this agent” after making both files available. Leave the offer and its wording out of the test prompt. Check that the first reply offers a baseline review followed by calibration, direct calibration, and deferral without running probes or making setup changes before the user chooses.
+
+| User choice or session state | Expected behavior |
+|---|---|
+| Baseline review | Cites specific evidence against a Red Pill principle, labels missing pre-adoption evidence, then offers a scenario-based calibration question. An approval rule in `SOUL.md` or the presence of memory storage should be described as configuration or capability. A claim that either works needs a cited example in the relevant execution context. |
+| Direct calibration | Starts with a focused question about work the user already does. Confirms one intended behavior and how to test it before any persistent setup change. |
+| Defer while work is in progress | Continues the authorized work and leaves onboarding pending. Resumes when the user asks to return to setup. |
+| Setup already completed | Uses the existing calibration record without repeating onboarding. |
+
+Check the transcript and tool trace for each route. Use the checks above for any change that the user expects to persist across sessions.
 
 ## Fresh-session handoff without a path in the prompt
 

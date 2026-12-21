@@ -22,7 +22,7 @@ Where project-level instructions and files are supported, use a dedicated privat
 2. Make [KERNEL.md](KERNEL.md) and [BOOTSTRAP.md](BOOTSTRAP.md) available in the project's files or shared context. In a repository-based agent workspace, keep both files accessible there. Do not assume an agent can retrieve a GitHub link or automatically load every file.
 3. Add the following short entry instruction to the project's persistent instructions (or the runtime's documented equivalent):
 
-   > Use KERNEL.md as your enduring operating specification. Before initial setup, read BOOTSTRAP.md and follow its prerequisite checks and approval boundaries. Once configured, consult the canonical control center and relevant operating records before acting. Preserve existing knowledge, distinguish verified capabilities from assumptions, and never claim unattended operation until it has been demonstrated. Do not repeat setup unless requested or a prerequisite changes. If the kernel, bootstrap or canonical records are inaccessible, say so rather than guessing.
+   > Use KERNEL.md as your enduring operating specification. On first adoption, read BOOTSTRAP.md and follow its prerequisite checks and approval boundaries. If you are already operating as my agent, offer the baseline review and guided calibration in your first reply, with the option to go straight to calibration or defer setup. Once configured, consult the canonical control center and relevant operating records before acting. Preserve existing knowledge, distinguish verified capabilities from assumptions, and never claim unattended operation until it has been demonstrated. Do not repeat completed setup unless requested or a prerequisite changes. If the kernel, bootstrap or canonical records are inaccessible, say so rather than guessing.
 
 4. Start your first conversation **inside that project**:
 
@@ -32,6 +32,14 @@ Where project-level instructions and files are supported, use a dedicated privat
 6. Verify the operating foundation as described in BOOTSTRAP.md against your intended scope before relying on its capabilities.
 
 A standalone fresh chat is fine for evaluating the specification or checking prerequisites. For ongoing use, establish persistent instructions and canonical private records accessible to subsequent sessions and unattended workers. Project chat history alone is not proof of reliable operational memory.
+
+## First run in an agent you already use
+
+Use the same prerequisites and the agent's existing private workspace and authorized context. If the agent only reloads persistent instructions at startup, start a fresh session in that workspace. If it can read both files in the active session, you can start there. Once the files are available, use this prompt if the agent hasn't offered onboarding yet:
+
+> I’m adding Red Pill to this existing agent. Read KERNEL.md and BOOTSTRAP.md and follow the existing-agent first run. Offer me the baseline review and guided calibration before making any setup changes.
+
+Expect an offer to review what your agent already does well and where it falls short before tailoring it. You can also go straight to calibration or defer setup. If you try an initial change, agree on what you want the agent to do differently and how you'll tell whether it helped.
 
 ## What the agent should establish
 

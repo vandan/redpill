@@ -11,6 +11,8 @@ Calibration establishes where the user wants their system to go. This protocol h
 
 This should be an ongoing operating responsibility, not exclusively a scheduled maintenance activity.
 
+When a user wants to monitor adherence during ordinary work and feed reusable findings back to Redpill, use the [adherence pilot](../../evals/adherence-pilot.md) to collect decision evidence, review it in a fresh session, and build regression cases.
+
 When an established model or harness limitation causes recurring friction or risk, use [capability gap resolution](../methods/capability-gap-resolution.md) to find and verify a mitigation.
 
 Simplification is as legitimate an improvement as adding a new capability.
