@@ -12,11 +12,11 @@ Start with a guided review of your current setup or go straight to tailoring. Re
 
 Paste this into a new session:
 
-> Read KERNEL.md and BOOTSTRAP.md from https://github.com/vandan/redpill. Confirm you can read both. Then ask whether I want a guided review of my AI environment’s defaults or want to go straight to tailoring Red Pill. You can read the public Red Pill files. Keep the first pass in chat and ask before changing settings, saving persistent instructions or making external changes.
+> Read KERNEL.md and BOOTSTRAP.md from https://github.com/vandan/redpill. Confirm you can read both. Then ask whether I want a guided baseline review followed by tailoring, want to go straight to tailoring, or want to defer setup and continue my current work. You can read the public Red Pill files. Keep the first pass in chat and ask before changing settings, saving persistent instructions or making external changes.
 
 If your agent cannot open the repository, attach or paste [KERNEL.md](KERNEL.md) and [BOOTSTRAP.md](BOOTSTRAP.md) into the same session.
 
-The guided review uses safe checks your environment supports to show what already works, what gets in your way and what Red Pill could change. The tailoring route starts with your goals and working preferences. Either route can use a small real task to show what changes. If a chat has limited tool access, ask which findings are based on observation and which still need checking.
+The guided review uses safe checks your environment supports to show what already works, what gets in your way and what Red Pill could change. It distinguishes demonstrated behavior from configuration and unknowns. The tailoring route asks focused questions about your goals and how you want the agent to handle real situations. Either route can use a small real task to show what changes.
 
 ## If you want to keep using Red Pill
 
@@ -26,7 +26,7 @@ Once you’ve tried a guided review or started tailoring and want Red Pill to ca
 
 The agent should check what your account and permissions support before recommending a setup. Depending on the environment, it might reuse a private project, a repository with project instructions, or another authorized place for context and preferences. If the chat is outside the intended workspace, it should help you choose where to continue. Changes that apply across projects need your explicit choice. If the current environment supports only chat, continue there and have the agent explain what can carry into a future session.
 
-If you already want to start tailoring, say so when the agent offers the guided review. You can begin in a project or folder you already use.
+You can begin in a project or profile you already use. Once both files are available, tell the agent you are adding Red Pill and ask it to follow the [existing-agent first run](BOOTSTRAP.md#first-run-in-an-existing-agent). For future adoption through persistent instructions, include that first-run direction in the agent's startup instructions. If the runtime only loads those instructions at startup, use a fresh session in the intended workspace.
 
 ### Check that it works in a fresh session
 
@@ -37,5 +37,7 @@ Use [bootstrap verification](BOOTSTRAP.md#6-verify-the-operating-foundation) for
 ## Keep working and update when useful
 
 Use the agreed launch path and ask the agent to resume from your current priorities and decisions. Review relevant upstream changes against the version you use, and agree on what to adopt before changing your setup.
+
+To monitor how an existing profile applies Red Pill during ordinary work, use the [persistent adherence pilot](evals/adherence-pilot.md#run-the-pilot-from-persistent-profile-instructions).
 
 This public repository contains the operating specification and optional methods. Keep personal records, credentials, employer information and private execution logs in your authorized private workspace.

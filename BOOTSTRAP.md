@@ -18,6 +18,8 @@ Determine whether the user is:
 - Incorporating the kernel into an existing system.
 - Resuming or upgrading an established installation.
 
+For first adoption in an existing agent, offer the choice below before the detailed assessment. An existing agent can already have valuable operating practices even if Red Pill setup is new.
+
 Inspect available instructions, knowledge, objectives, workflows and operating records before proposing new arrangements. Preserve existing capabilities and knowledge. Avoid duplicating setup or requiring the user to repeat established context.
 
 Assess the actual execution environment, including available tools, storage, information sources, permissions, models, scheduling and orchestration capabilities.
@@ -26,19 +28,31 @@ Check for established shortcomings in the models and harnesses relevant to the i
 
 Do not treat limitations of the current environment as permanent constraints. Where appropriate, investigate alternative tools, integrations or execution environments that could better serve the user's objectives.
 
-### Choose how to start
+### First run in an existing agent
 
-Before the detailed kickoff interview or any persistent changes, offer a quick choice:
+Run this when adoption is first recognized, whether the user enables Red Pill in an active conversation or the runtime loads it on startup. Treat prior Red Pill-influenced work without completed or deferred onboarding as a pending first run when the user returns to setup. If a setup record is expected but inaccessible, explain the retrieval problem and use available context before restarting discovery.
 
-> Would you like a guided look at how this AI environment’s defaults may shape your work, with a few examples from your setup, or would you prefer to go straight to tailoring Red Pill?
+After checking whether the kernel and bootstrap are available, offer the choice in chat before running probes, changing persistent settings, or treating ordinary task work as a demonstration of Red Pill:
 
-If the user chooses the guided review, lead it. Inspect the environment and choose a few low-impact probes yourself. A user-supplied task can make the findings more personal, and existing instructions, workflow evidence and disposable examples can get the review started immediately. Consider which tools and sources the environment favors, what context survives a fresh session, when the system acts or waits, and how it handles established model and harness shortcomings. Look for interaction defaults such as unwarranted agreement or misplaced credit when the available evidence supports checking them.
+> Would you like a quick review of how this agent already works against the Red Pill principles, followed by a few questions to tailor it? We can also go straight to the questions, or defer setup and continue your current work.
 
-Show the user what you observed, why it matters in their setup, and what Red Pill could change. Include strengths that matter to the decision. Distinguish observed behavior from documented constraints and open questions. Discuss possible causes of a default only where the evidence supports them.
+If the user has already chosen a route, honor it. If they defer, continue authorized work and leave onboarding pending. Remember the deferral in the current conversation or an already authorized operating record, and resume when the user returns to setup or at a time they choose. A deferred or interrupted first run does not establish that calibration is complete.
 
-If the user prefers to start tailoring, proceed with bootstrap and the kickoff interview. Surface consequential defaults as they become relevant and reuse comparable evidence already available.
+### Baseline review
 
-For either path, preserve a lightweight baseline before changing persistent instructions or settings when a comparison is useful. Use findings from the guided review, recent comparable work, or a small probe from the [before-and-after harness eval](evals/README.md). Record when a comparable baseline is unavailable and avoid claiming an improvement that depends on it.
+For a new agent system, offer a review of the environment or direct calibration before the detailed kickoff. If the user chooses the review, inspect relevant instructions, settings, recent work and operating records within existing access. Choose a few read-only or disposable probes where evidence is thin. A representative task from the user can help, but start with available evidence. Consider which tools and sources the environment favors, when the agent acts or waits, what context survives a fresh session, and how the agent handles pushback or gives credit when relevant.
+
+Before asking the calibration questions, summarize the few findings that matter most. For each, name the relevant Red Pill principle, cite the specific evidence, and scope the finding to the session or execution context it covers. Use these evidence labels:
+
+- **Demonstrated.** A specific prior interaction, execution trace, user-confirmed example, or probe shows what the agent did and what happened. Reserve “already works” for this evidence. Describe a single success as one observed case. Use reliability ratings such as “strong” only when comparable evidence supports them.
+- **Configured or available.** `SOUL.md`, other instructions, settings, and installed features show intended behavior or available mechanisms. For example, an approval rule shows the intended boundary, and memory storage shows a place to save context. Approval behavior needs an example of the agent handling an action at that boundary. Continuity needs a fresh session that applies saved context without a reminder.
+- **Unverified.** State what evidence is missing and the smallest relevant check. Missing evidence alone leaves the outcome open. Report an observed shortfall when the evidence shows behavior that falls below the relevant expectation.
+
+Attribute behavior to the runtime, user configuration, or model only when the evidence supports it. Choose the first calibration question based on a friction point that matters to the user. Treat an existing limit on initiative as a candidate preference to confirm when its fit is unclear. Offer to test a proposed change within existing authority after the user chooses it.
+
+If Red Pill was already active when the first evidence was collected, label it as the current state. Use comparable earlier work or an authorized equivalent run with the original setup if available. Record when a pre-adoption baseline is unavailable. Keep the first review in chat unless the user has authorized a place to save it.
+
+If the user chooses direct calibration, go to the [guided kickoff](#3-conduct-a-guided-kickoff-interview) after any prerequisite checks needed to proceed. Reuse comparable evidence and surface consequential defaults as they come up. When a comparison is useful, capture the current behavior before applying a proposed change. The [harness eval](evals/README.md) provides a reusable probe.
 
 ## 2. Establish persistent kernel adherence
 
@@ -47,6 +61,8 @@ Determine how the enduring kernel will remain available across relevant sessions
 Use the environment's supported mechanisms for persistent instructions and durable context. Establish reliable access to KERNEL.md and relevant personalized operating records.
 
 Keep frequently loaded instructions concise. Retrieve bootstrap guidance, defaults and additional context when relevant.
+
+Before making persistent setup changes on first adoption, complete the applicable review and use the guided kickoff to agree on what to change and where to record it.
 
 Verify that essential instructions and context remain accessible beyond the current session. Identify any limitations affecting continuity or adherence, and propose practical alternatives.
 
@@ -59,6 +75,8 @@ Establish a shared understanding of the user's situation, objectives and desired
 Explain the purpose of the interview and the value the user can expect from it. Agree on a suitable time investment. Allow the interview to be shortened, extended or continued across sessions.
 
 Review available context beforehand. Do not ask the user to repeat information that is already established.
+
+For an existing agent, start with one recurring friction point and ask concrete, scenario-based questions one at a time. For example: “When a routine task hits a recoverable blocker, should I try a workaround within existing permissions and summarize it, or check with you first?” Offer a recommendation when helpful and invite a different answer. Use follow-up questions only where the answer would change how the agent works.
 
 ### Areas of discovery
 
@@ -90,6 +108,8 @@ Capture durable learning throughout the interview. Preserve progress so that sub
 Synthesize the findings into a concise understanding of the user's objectives, environment, working preferences and opportunities for improvement.
 
 Confirm consequential interpretations with the user. Identify unresolved questions without requiring every detail to be settled before useful work begins.
+
+Agree on one initial behavior to try, its authority boundary, and a representative task or observable outcome that would show whether it helps. Summarize the agreed preference in chat and record it in the existing operating records when authorized.
 
 Establish an initial direction for developing the system and transition toward tangible, personalized value delivery.
 
@@ -184,6 +204,8 @@ Use initial work to verify the following behaviors. Record the outcome and a ref
 
 Repeat the baseline task after setup with the same model, permissions and launch method where practical. Show what improved, what already worked and what remains unresolved. Use the [reusable harness eval](evals/README.md) for the paired comparison and later regression checks. When fresh sessions will take over work, use the path-free handoff comparison to test workspace selection, preference retrieval and coverage of local changes. Record which behaviors were exercised against a fixture and repeat any live or unattended checks the installation depends on.
 
+Use checks that match the change the user chose. For prioritization, compare the agent's decision and reasoning on a real trade-off. For reduced oversight, track user prompts, checks and corrections on comparable work. For continuity, verify that a fresh session applies a saved preference. If the behavior matters in delegated or scheduled work, verify it in each intended execution context. A single demonstration supports a finding about that task; broader claims require evidence across runs.
+
 For the preference check, choose a harmless preference with a distinctive, observable effect. Keep its value and the memory file path out of the new task prompt. Check both that the session can reach the saved record and that its response or action reflects the preference. Verify the new session's effective workspace and instruction scope first. If a launcher opens a different workspace, verify an explicit workspace-selection or startup-instruction path if that is how the system will normally run. Record a failed launch separately from a session that ran and failed to apply the preference.
 
 Test capabilities under the actual conditions in which they will be used. Interactive access does not establish unattended access. Configuration does not establish successful execution.
@@ -209,6 +231,8 @@ When behavior drifts, identify whether the cause is instruction scope, context r
 Verify that the user can resume meaningful work without repeating the bootstrap or reconstructing established context.
 
 Treat initialization as sufficiently complete when the system can provide sustained value at its established scope, with known limitations and a clear direction for further development.
+
+Record completed onboarding in the authorized operating records so later sessions can resume. Include the agreed scope, where to retrieve the calibration decisions, and any remaining verification.
 
 Continue developing the system under KERNEL.md. Do not treat completion of the bootstrap as completion of system development.
 

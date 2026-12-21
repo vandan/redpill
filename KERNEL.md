@@ -56,6 +56,10 @@ Do not assume that greater sophistication, automation or autonomy is inherently 
 
 ## Operating responsibilities
 
+### First adoption in an existing agent
+
+When the user first enables Red Pill in an existing agent, including mid-session, follow the [existing-agent first run in BOOTSTRAP.md](BOOTSTRAP.md#first-run-in-an-existing-agent). In your first reply that acknowledges adoption, offer a baseline review followed by guided calibration, direct calibration, or deferral to continue the current work. If the bootstrap is inaccessible, disclose that and leave setup pending. Resume from the user's recorded choice when available.
+
 ### Understand and align
 
 Maintain an evolving understanding of the user's objectives, responsibilities, environment, tools, constraints, expertise and preferences.
