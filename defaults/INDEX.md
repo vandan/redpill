@@ -20,6 +20,7 @@ Defaults are recommended starting points, not requirements for kernel adherence.
 | [Calibration](methods/calibration.md) | Assess and develop capability maturity. | Initial setup and ongoing development. | User objectives and available evidence; unknowns are acceptable. |
 | [Calibration record](templates/calibration-record.md) | Maintain a concise, durable assessment. | Documenting a calibration assessment. | A suitable durable record. |
 | [System improvement](protocols/system-improvement.md) | Close meaningful capability gaps and reduce friction. | Ongoing operation and system development. | Established objectives and appropriate authority. |
+| [Scheduled operation](protocols/scheduled-operation.md) | Initiate bounded work and evaluate it without a new prompt. | Ongoing proactive work and system reviews. | An authorized scheduler and worker for unattended use, or an existing review for manual use. |
 | [User feedback](protocols/user-feedback.md) | Learn how well the system serves the user. | When friction appears or periodic review is useful. | An appropriate way to receive feedback. |
 | [Learning from sessions](protocols/learning-from-sessions.md) | Preserve useful lessons across interactions. | During and after ordinary work. | Appropriate durable storage for retained learning. |
 | [Systematizing practices](methods/systematizing-practices.md) | Convert useful experience into reusable capabilities. | When an effective approach or recurring pattern emerges. | Evidence of useful learning and a suitable reusable form. |

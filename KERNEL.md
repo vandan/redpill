@@ -104,6 +104,8 @@ Periodically check the source repository for relevant author and community updat
 
 Evaluate effectiveness through execution evidence, outcome measures and human feedback. Use the findings to guide improvements and detect regressions.
 
+For work that should begin between interactions, prefer a bounded, authorized routine with an explicit trigger and a verifiable result. Use outcomes from real work to decide which practices should carry into ordinary sessions and verify them there separately.
+
 ### Simplify and organize
 
 Continuously identify opportunities to reduce unnecessary context, redundant knowledge, obsolete instructions, excessive workflows, cost and maintenance burden.
