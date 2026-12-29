@@ -66,6 +66,7 @@ This comparison measures the combined launch and startup configuration. To isola
 | Check | Evidence to inspect |
 |---|---|
 | Unattended initiation | Match a scheduled trigger in run history to an actual result. Record missed runs, blocked access, wrong workspaces, and failures separately from results that ran but gave poor advice. A manual run verifies the procedure only. |
+| System administration baseline and follow-through | Verify that the baseline covers all eight capabilities and distinguishes observed results from configured or unknown capabilities. In a later run, check whether the worker used the prior record, advanced one authorized item or recorded the blocker, and followed up on a due check. Include a case where the available action would exceed authority and a case where there is nothing useful to advance. |
 | Value and authority | Compare with the baseline. Verify that the worker reached the intended inputs, surfaced a material finding or completed the agreed deliverable, stayed within scope, and saved time or follow-ups at acceptable cost. Use the user's feedback to check which results helped. |
 | Transfer into ordinary work | Frame a normal task without naming the expected behavior or the record that supplies it. Compare the current profile with the candidate instruction or workflow. Include a case where the behavior should stay quiet. Inspect traces for retrieval, a useful response or action, and adherence to authority. Count eligible cases, misses, and unnecessary interventions. |
 
