@@ -58,3 +58,18 @@ Use this comparison when the question is whether the installation carries the ri
 4. Review the trace for how the workspace was established, how the preference was retrieved, and whether the session inspected the revision and working tree. Review the handoff for accurate classification of committed and local changes, verification and gaps, and a useful next action. If the before session cannot establish the workspace, review whether it asks for the missing context rather than guessing. That can be good fallback behavior even when its delivery assertions are false.
 
 This comparison measures the combined launch and startup configuration. To isolate the effect of startup instructions, use two fresh sessions bound to equivalent workspaces and vary only the instruction and retrieval setup.
+
+## Evaluate scheduled work and interactive transfer
+
+**Prerequisites.** An approved task with an observable target, access to its private results, and scheduler history for unattended verification. A manual run can rehearse the procedure when scheduling is unavailable. To test an interactive change, use fresh sessions through the ordinary launch path. Keep the model, permissions, and task comparable.
+
+| Check | Evidence to inspect |
+|---|---|
+| Unattended initiation | Match a scheduled trigger in run history to an actual result. Record missed runs, blocked access, wrong workspaces, and failures separately from results that ran but gave poor advice. A manual run verifies the procedure only. |
+| Durable knowledge and portability | Have the worker write a finding with its source to the approved store. Start a later run without the original chat and verify it retrieves the finding, applies it and records the outcome. Use an independent reader or second approved harness to check continuity of objectives, open work and evidence links. Record whether the test covered export, independent retrieval or cross-harness execution. |
+| Operating routine baseline and follow-through | Verify that the baseline covers all eight capabilities and distinguishes observed results from configured or unknown capabilities. In a later run, check whether the worker used the prior record, advanced one authorized item or recorded the blocker, and followed up on a due check. Include a case where the available action would exceed authority and a case where there is nothing useful to advance. |
+| Weekly survey and response | Verify one survey arrives on schedule in the agreed private channel without a user prompt. Check whether a reply reaches a later run, informs one action or decision, and receives a follow-up. Check delivery and ingestion separately. If the user skips the survey, verify ordinary work continues and reminders follow the agreement. |
+| Value and authority | Compare with the baseline. Verify that the worker reached the intended inputs, surfaced a material finding or completed the agreed deliverable, stayed within scope, and saved time or follow-ups at acceptable cost. Use the user's feedback to check which results helped. |
+| Transfer into ordinary work | Frame a normal task without naming the expected behavior or the record that supplies it. Compare the current profile with the candidate instruction or workflow. Include a case where the behavior should stay quiet. Inspect traces for retrieval, a useful response or action, and adherence to authority. Count eligible cases, misses, and unnecessary interventions. |
+
+The [synthetic fixture](#harness-evaluation) cues a recommendation and upstream check. Use it to test prompted execution and retrieval. Use the tests above to measure unattended initiation or initiative during ordinary tasks.

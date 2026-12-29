@@ -4,11 +4,11 @@
 
 Red Pill helps you adapt an AI agent around your goals, working preferences and authority. It helps surface defaults that matter, such as tools favoring their own ecosystem, fresh sessions losing project context, or an agent waiting for direction when you wanted it to take initiative.
 
-Start with a guided review of your current setup or go straight to tailoring. Red Pill is an experimental set of operating instructions for an agent you already use. The project has exercised individual checks in Codex. Setup still needs verification in your own environment.
+Red Pill is an experimental operating specification for an agent you already use. Start with a guided review or go straight to tailoring. For ongoing use, establish a **portable knowledge system** in storage you control. The scheduled operating routine uses it to advance your objectives, and the weekly survey adds your feedback to what the system learns from its own work.
 
 ## Objectives
 
-Red Pill aims to change how your AI behaves out of the box.
+Red Pill aims to improve what your AI does during ordinary work and what it can accomplish between sessions.
 
 - **Counter provider bias.** When your AI defaults to its own provider’s models or tools, have it consider alternatives and compare them on results, cost and the access you authorize.
 - **Look beyond the sources already connected.** When built-in search or existing integrations return stale or incomplete information, have your AI identify better sources and check what it can access.
@@ -32,23 +32,23 @@ The guided review uses safe checks your environment supports to show what alread
 
 ## If you want to keep using Red Pill
 
-Once you’ve tried a guided review or started tailoring and want Red Pill to carry into future sessions, continue in the same chat:
+**Prerequisites.** Choose an authorized private store that you can inspect and transfer across harnesses. For unattended operation, you also need an account and workspace with scheduling enabled, authority to create the task, and a worker that can reach the relevant knowledge records and approved result destination. If scheduling is unavailable or declined, use the same records in an existing review or on demand. The [scheduled operation guide](defaults/protocols/scheduled-operation.md#prerequisites) covers execution options for Codex and Claude Code.
 
-> Help me keep using Red Pill here. First ask where I want it to apply and what I want to carry into a fresh session, unless we already established both. Check only the workspace and existing instruction or preference locations relevant to that scope. Propose the smallest setup, explain how we’ll verify it in a fresh session, and wait for my approval before saving anything.
+Once you have identified a recurring problem or objective, continue in the same chat:
 
-The agent should check what your account and permissions support before recommending a setup. Depending on the environment, it might reuse a private project, a repository with project instructions, or another authorized place for context and preferences. If the chat is outside the intended workspace, it should help you choose where to continue. Changes that apply across projects need your explicit choice. If the current environment supports only chat, continue there and have the agent explain what can carry into a future session.
+> Help me pilot Red Pill for one profile or workspace. Read the knowledge system, scheduled operation, and user feedback guides. Start by finding a private, portable place for the knowledge this pilot will use and create. Reuse an appropriate store I already have if possible. Use an objective we’ve identified to draft the operating routine and weekly survey, and explain how you’ll verify that feedback reaches the store and changes later work. Wait for my approval before saving or scheduling anything.
 
-You can begin in a project or profile you already use. Once both files are available, tell the agent you are adding Red Pill and ask it to follow the [existing-agent first run](BOOTSTRAP.md#first-run-in-an-existing-agent). For future adoption through persistent instructions, include that first-run direction in the agent's startup instructions. If the runtime only loads those instructions at startup, use a fresh session in the intended workspace.
+The [knowledge system guide](defaults/protocols/knowledge-system.md) covers the records to keep, how to reuse an existing store, and how to test continuity. The [operating routine](defaults/protocols/scheduled-operation.md#what-to-schedule) uses those records across all eight kernel capabilities. The [weekly survey](defaults/protocols/user-feedback.md#weekly-user-survey) adds your feedback. Red Pill follows up on one priority and records whether the change helped.
 
 ### Check that it works in a fresh session
 
-During setup, agree on one harmless preference you can spot in a response, such as a distinctive heading for review handoffs. Start another fresh session using the agreed launch path and ask for a handoff or another relevant task without restating the preference or giving a project path. Check that the agent identifies the intended workspace, applies the preference and uses the relevant current records. If it misses, check the launch location, startup instructions and record access before relying on continuity.
+If you adopt project instructions or expect fresh sessions to pick up a routine's output, agree on one observable effect, such as applying a saved handoff preference or retrieving an unresolved finding. Start a fresh session through the normal launch path and ask for an ordinary relevant task without identifying the expected behavior or its file. Check that the session finds the intended context and uses it appropriately.
 
 Use [bootstrap verification](BOOTSTRAP.md#6-verify-the-operating-foundation) for the full checks and the [harness eval](evals/README.md) for a repeatable before-and-after comparison. Verify scheduled or delegated work in the environment where it will run.
 
 ## Keep working and update when useful
 
-Use the agreed launch path and ask the agent to resume from your current priorities and decisions. Review relevant upstream changes against the version you use, and agree on what to adopt before changing your setup.
+Review the routine's results against your objective and adjust, pause or retire it as evidence warrants. Keep useful findings in records you control. Review relevant upstream changes against the version you use, and agree on what to adopt before changing your setup.
 
 To monitor how an existing profile applies Red Pill during ordinary work, use the [persistent adherence pilot](evals/adherence-pilot.md#run-the-pilot-from-persistent-profile-instructions).
 

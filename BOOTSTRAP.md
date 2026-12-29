@@ -54,13 +54,13 @@ If Red Pill was already active when the first evidence was collected, label it a
 
 If the user chooses direct calibration, go to the [guided kickoff](#3-conduct-a-guided-kickoff-interview) after any prerequisite checks needed to proceed. Reuse comparable evidence and surface consequential defaults as they come up. When a comparison is useful, capture the current behavior before applying a proposed change. The [harness eval](evals/README.md) provides a reusable probe.
 
-## 2. Establish persistent kernel adherence
+## 2. Choose how Red Pill will operate
 
 Determine how the enduring kernel will remain available across relevant sessions and execution environments.
 
-Use the environment's supported mechanisms for persistent instructions and durable context. Establish reliable access to KERNEL.md and relevant personalized operating records.
+For ongoing proactive work, establish the [portable knowledge system](defaults/protocols/knowledge-system.md) first. Set up the [Red Pill operating routine](defaults/protocols/scheduled-operation.md) and [weekly user survey](defaults/protocols/user-feedback.md#weekly-user-survey) around it. Use a current objective to prioritize action. Give the routine explicit access to KERNEL.md and the records it needs. Agree on a survey day and private delivery and reply path. If scheduling is unavailable or declined, bring the survey to an existing weekly review and run the operating routine there or on demand.
 
-Keep frequently loaded instructions concise. Retrieve bootstrap guidance, defaults and additional context when relevant.
+Use project or profile instructions when an agreed behavior needs to apply during ordinary sessions. Keep them concise and test the behavior on a representative fresh-session task before relying on it.
 
 Before making persistent setup changes on first adoption, complete the applicable review and use the guided kickoff to agree on what to change and where to record it.
 
@@ -109,7 +109,7 @@ Synthesize the findings into a concise understanding of the user's objectives, e
 
 Confirm consequential interpretations with the user. Identify unresolved questions without requiring every detail to be settled before useful work begins.
 
-Agree on one initial behavior to try, its authority boundary, and a representative task or observable outcome that would show whether it helps. Summarize the agreed preference in chat and record it in the existing operating records when authorized.
+Agree on one initial behavior or routine to try, its authority boundary, and a representative task or observable outcome that would show whether it helps. Use the interview to resolve decisions that affect the pilot. Summarize the agreement in chat and record it in the existing operating records when authorized.
 
 Establish an initial direction for developing the system and transition toward tangible, personalized value delivery.
 
@@ -147,7 +147,7 @@ Reuse existing tools, workflows and information structures where they serve the 
 
 Consult the [defaults catalog](defaults/INDEX.md) when suitable approaches are absent. Recommend practical starting arrangements without requiring the user to design every aspect of the system.
 
-Establish durable storage and reliable retrieval for relevant knowledge, objectives, work, decisions and system development records. Keep information organized for both agent retrieval and human navigation.
+Use the [knowledge system guide](defaults/protocols/knowledge-system.md) to establish the authoritative records for objectives, work, decisions, feedback and learning. Agree on ownership, read and write scope, and the recovery and transfer path. Before relying on recurring work, verify that the intended worker can read the current records and persist an authorized update that a later run can retrieve. If the worker cannot use the store, resolve access or use a manual review with the same records.
 
 Agree on appropriate authority, confidentiality boundaries, spending limits and expectations of proactive operation.
 
@@ -156,6 +156,8 @@ Identify capabilities that require additional tools, access, infrastructure or p
 Record the source repository, the branch or release channel to follow, and the kernel revision in use. Establish an occasional check for useful author and community updates. Use an authorized schedule where supported or include the check in an existing review routine.
 
 Do not provision unnecessary infrastructure or activate recurring work without appropriate authorization.
+
+For a scheduled pilot, agree on the execution environment, inputs, private destination, cadence, success measure and review date. Use the [capability coverage and default schedule](defaults/protocols/scheduled-operation.md#what-to-schedule) to establish the first baseline and assign ongoing checks. Rehearse in the intended worker context, then verify the first unattended run, the survey's delivery and the path a reply takes into subsequent work.
 
 ## 5. Deliver initial personalized value
 
@@ -208,7 +210,7 @@ Use checks that match the change the user chose. For prioritization, compare the
 
 For the preference check, choose a harmless preference with a distinctive, observable effect. Keep its value and the memory file path out of the new task prompt. Check both that the session can reach the saved record and that its response or action reflects the preference. Verify the new session's effective workspace and instruction scope first. If a launcher opens a different workspace, verify an explicit workspace-selection or startup-instruction path if that is how the system will normally run. Record a failed launch separately from a session that ran and failed to apply the preference.
 
-Test capabilities under the actual conditions in which they will be used. Interactive access does not establish unattended access. Configuration does not establish successful execution.
+Test capabilities under the actual conditions in which they will be used. For scheduled work, check whether the trigger fired and the worker produced a useful result within scope. For changes proposed for ordinary prompts, test fresh sessions with an ordinary task that leaves the expected behavior implicit. See the [scheduled and interactive evaluation](evals/README.md#evaluate-scheduled-work-and-interactive-transfer).
 
 Distinguish demonstrated capabilities, unverified capabilities, limitations and unresolved prerequisites.
 
