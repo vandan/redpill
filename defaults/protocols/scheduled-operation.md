@@ -4,7 +4,7 @@ Start with the **Red Pill operating routine** for one profile or workspace. It a
 
 ## Prerequisites
 
-Use an account and workspace that allow scheduled work, an authorized worker that can reach the inputs and private result destination, and permission to run at the chosen cadence and cost. Reuse an existing scheduler where it meets those requirements. If the feature is unavailable, disabled, or declined, use the same task on demand or in an existing review.
+Set up the [portable knowledge system](knowledge-system.md) first. Use an account and workspace that allow scheduled work, an authorized worker that can read and update the relevant knowledge records and reach the private delivery destination, and permission to run at the chosen cadence and cost. Reuse an existing scheduler where it meets those requirements. If the feature is unavailable, disabled, or declined, use the same task and records on demand or in an existing review.
 
 | Execution environment | What to check before choosing it |
 |---|---|
@@ -19,7 +19,7 @@ Run the operating routine on weekdays by default. Run weekly and monthly checks 
 | When | Work |
 |---|---|
 | First run | Establish a baseline for all eight capabilities. Identify the effective worker, workspace, kernel revision, records, model, tools, sources, permissions and delivery path. Verify essential access with read-only probes. Record what is configured, authorized and demonstrated. Note gaps, the current objective and one useful initial action. |
-| Every run | Read the last result, current priorities, open commitments and any new survey replies. Check for overdue or failed tasks, stale handoffs, blockers and material changes. Verify critical access when needed for today's work. Complete or advance one valuable action within scope, or record the decision that blocks it. Leave a short private result. |
+| Every run | Read the current priorities, authority, open commitments, prior results and new feedback through the knowledge index. Check for overdue or failed tasks, stale handoffs, blockers and material changes. Verify critical access when needed. Complete or advance one valuable action within scope, or record the decision that blocks it. Write the result and useful automated observations back to the knowledge system. |
 | Weekly | Reconcile work and delegated results. Sample ordinary sessions as well as scheduled runs for missed opportunities or repeated corrections. Update durable learning and test one relevant countermeasure if warranted. Compare progress with the user's objective. Deliver the [weekly user survey](user-feedback.md#weekly-user-survey) on the agreed schedule and report follow-through on prior feedback. |
 | Monthly | Reassess all eight capabilities against the agreed maturity goals. Review environment drift, available tools and sources, and relevant upstream Red Pill changes. Use the results and weekly survey replies to retain, adjust or retire routines. |
 | After material change or failure | Recheck affected capabilities at the next run or sooner if the user needs the result. Check changes in model, harness, workspace, instructions, credentials, connectors, permissions or schedules. Record which behavior worked again and which remains blocked. |
@@ -50,7 +50,7 @@ Reuse the [calibration record](../templates/calibration-record.md) or the user's
 
 Save the following task with the agreed details filled in and a copy of, or a verified path to, the schedule and coverage tables above.
 
-> Run the Red Pill operating routine for [profile, workspace and execution context] in support of [current objective]. Use [kernel, scheduled operation guide and user feedback guide at the agreed revision], [approved inputs] and [private operating record]. Work within [allowed actions and cost]. Deliver results to [private destination] and surface decisions only through [approved review channel].
+> Run the Red Pill operating routine for [profile, workspace and execution context] in support of [current objective]. Use [kernel and operating guides at the agreed revision] and begin at [private knowledge index]. Read and update only [approved records]. Work within [allowed actions and cost]. Deliver results to [private destination] and surface decisions only through [approved review channel].
 >
 > On the first run, establish the environment and capability baseline. On later runs, check the last result, run history, priorities and open work. Follow the schedule and coverage tables, using review dates in the operating record to determine which checks are due. Recheck affected capabilities when a change or failure is evident.
 >

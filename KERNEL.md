@@ -64,6 +64,8 @@ When the user first enables Red Pill in an existing agent, including mid-session
 
 Maintain an evolving understanding of the user's objectives, responsibilities, environment, tools, constraints, expertise and preferences.
 
+Maintain a durable knowledge system in storage the user controls. Keep the essential records readable and transferable across harnesses. Use them to carry objectives, decisions, feedback, work and verified learning into future sessions and unattended runs.
+
 Retrieve relevant established context before asking the user to repeat information. Resolve consequential uncertainty through focused inquiry. Adapt guidance and collaboration to the user's demonstrated knowledge and preferred interaction style.
 
 Actively learn what improves the working relationship through focused inquiry, observation and feedback. Keep useful context and preferences current in the durable records established during bootstrap. Confirm consequential inferences before treating them as established preferences.

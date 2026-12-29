@@ -4,7 +4,7 @@
 
 Red Pill helps you adapt an AI agent around your goals, working preferences and authority. It helps surface defaults that matter, such as tools favoring their own ecosystem, fresh sessions losing project context, or an agent waiting for direction when you wanted it to take initiative.
 
-Red Pill is an experimental operating specification for an agent you already use. Start with a guided review or go straight to tailoring. For ongoing use, start with the scheduled **Red Pill operating routine** and a weekly user survey. The routine advances a real objective and develops the agent system that supports it. The survey gives you a regular way to tell it where it helped and where it fell short.
+Red Pill is an experimental operating specification for an agent you already use. Start with a guided review or go straight to tailoring. For ongoing use, establish a **portable knowledge system** in storage you control. The scheduled operating routine uses it to advance your objectives, and the weekly survey adds your feedback to what the system learns from its own work.
 
 ## Objectives
 
@@ -32,13 +32,13 @@ The guided review uses safe checks your environment supports to show what alread
 
 ## If you want to keep using Red Pill
 
-**Prerequisites.** For unattended operation, you need an account and workspace with scheduling enabled, authority to create the task, and a worker that can reach the agreed inputs and private destination. If scheduling is unavailable or declined, run the same routine in an existing review or on demand. The [scheduled operation guide](defaults/protocols/scheduled-operation.md#prerequisites) covers execution options for Codex and Claude Code.
+**Prerequisites.** Choose an authorized private store that you can inspect and transfer across harnesses. For unattended operation, you also need an account and workspace with scheduling enabled, authority to create the task, and a worker that can reach the relevant knowledge records and approved result destination. If scheduling is unavailable or declined, use the same records in an existing review or on demand. The [scheduled operation guide](defaults/protocols/scheduled-operation.md#prerequisites) covers execution options for Codex and Claude Code.
 
 Once you have identified a recurring problem or objective, continue in the same chat:
 
-> Help me pilot the Red Pill operating routine for one profile or workspace. Read the scheduled operation and user feedback guides. Use an objective we’ve identified to prioritize the work. Check the scheduler and worker access. Draft the routine and weekly survey, including their cadence, authority, private delivery and reply path, and how we’ll verify them. Wait for my approval before saving or scheduling anything.
+> Help me pilot Red Pill for one profile or workspace. Read the knowledge system, scheduled operation, and user feedback guides. Start by finding a private, portable place for the knowledge this pilot will use and create. Reuse an appropriate store I already have if possible. Use an objective we’ve identified to draft the operating routine and weekly survey, and explain how you’ll verify that feedback reaches the store and changes later work. Wait for my approval before saving or scheduling anything.
 
-The [scheduled operation guide](defaults/protocols/scheduled-operation.md#what-to-schedule) defines the work across all eight kernel capabilities. The [weekly survey](defaults/protocols/user-feedback.md#weekly-user-survey) is part of initial setup. Red Pill brings it to you on the agreed day, records the feedback you choose to share, and follows up on one priority. A proven practice can become a reusable workflow or a small project instruction backed by a fresh-session test.
+The [knowledge system guide](defaults/protocols/knowledge-system.md) covers the records to keep, how to reuse an existing store, and how to test continuity. The [operating routine](defaults/protocols/scheduled-operation.md#what-to-schedule) uses those records across all eight kernel capabilities. The [weekly survey](defaults/protocols/user-feedback.md#weekly-user-survey) adds your feedback. Red Pill follows up on one priority and records whether the change helped.
 
 ### Check that it works in a fresh session
 

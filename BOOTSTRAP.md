@@ -58,7 +58,7 @@ If the user chooses direct calibration, go to the [guided kickoff](#3-conduct-a-
 
 Determine how the enduring kernel will remain available across relevant sessions and execution environments.
 
-For ongoing proactive work, start with the [Red Pill operating routine](defaults/protocols/scheduled-operation.md) when scheduling is supported and wanted. Use a current objective to prioritize action. Give the routine explicit access to KERNEL.md and relevant operating records through its own configuration. Set up the [weekly user survey](defaults/protocols/user-feedback.md#weekly-user-survey) alongside it, with an agreed day and private delivery and reply path. If scheduling is unavailable or declined, bring the survey to an existing weekly review and run the operating routine there or on demand.
+For ongoing proactive work, establish the [portable knowledge system](defaults/protocols/knowledge-system.md) first. Set up the [Red Pill operating routine](defaults/protocols/scheduled-operation.md) and [weekly user survey](defaults/protocols/user-feedback.md#weekly-user-survey) around it. Use a current objective to prioritize action. Give the routine explicit access to KERNEL.md and the records it needs. Agree on a survey day and private delivery and reply path. If scheduling is unavailable or declined, bring the survey to an existing weekly review and run the operating routine there or on demand.
 
 Use project or profile instructions when an agreed behavior needs to apply during ordinary sessions. Keep them concise and test the behavior on a representative fresh-session task before relying on it.
 
@@ -147,7 +147,7 @@ Reuse existing tools, workflows and information structures where they serve the 
 
 Consult the [defaults catalog](defaults/INDEX.md) when suitable approaches are absent. Recommend practical starting arrangements without requiring the user to design every aspect of the system.
 
-Establish durable storage and reliable retrieval for relevant knowledge, objectives, work, decisions and system development records. Keep information organized for both agent retrieval and human navigation.
+Use the [knowledge system guide](defaults/protocols/knowledge-system.md) to establish the authoritative records for objectives, work, decisions, feedback and learning. Agree on ownership, read and write scope, and the recovery and transfer path. Before relying on recurring work, verify that the intended worker can read the current records and persist an authorized update that a later run can retrieve. If the worker cannot use the store, resolve access or use a manual review with the same records.
 
 Agree on appropriate authority, confidentiality boundaries, spending limits and expectations of proactive operation.
 
