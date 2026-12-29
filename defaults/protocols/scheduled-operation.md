@@ -1,6 +1,6 @@
 # Scheduled operation
 
-Start with one **AI system administration** job for one profile or workspace. Its remit is to keep the agent system usable, follow through on agreed work, and improve how it serves the user's objectives. Use a real objective to prioritize actions and judge value. Review the health and usefulness of all eight kernel capabilities over the review cycle.
+Start with the **Red Pill operating routine** for one profile or workspace. It advances the user's objectives and develops the agent system that supports them. Use a real objective to prioritize actions and judge value. Review all eight kernel capabilities over the cycle and establish the weekly user survey at setup.
 
 ## Prerequisites
 
@@ -14,14 +14,14 @@ Use an account and workspace that allow scheduled work, an authorized worker tha
 
 ## What to schedule
 
-Run one job on weekdays by default, with weekly and monthly checks inside it on the first scheduled run due for each review. Reuse existing routines that cover the same work. Adjust cadence to workload, cost and urgency. Add a separate schedule only when the work needs a different trigger, worker or authority.
+Run the operating routine on weekdays by default. Run weekly and monthly checks when due. Deliver the survey on the user’s agreed weekly schedule, with its own trigger if needed for timing or delivery. Reuse existing routines that cover the same work. Adjust cadence to workload, cost and urgency.
 
 | When | Work |
 |---|---|
 | First run | Establish a baseline for all eight capabilities. Identify the effective worker, workspace, kernel revision, records, model, tools, sources, permissions and delivery path. Verify essential access with read-only probes. Record what is configured, authorized and demonstrated. Note gaps, the current objective and one useful initial action. |
-| Every run | Read the last result, current priorities and open commitments. Check for overdue or failed tasks, stale handoffs, blockers and material changes. Verify critical access when needed for today's work. Complete or advance one valuable action within scope, or record the decision that blocks it. Leave a short private result. |
-| Weekly | Reconcile work and delegated results. Sample ordinary sessions as well as scheduled runs for missed opportunities or repeated corrections. Update durable learning and test one relevant countermeasure if warranted. Compare progress with the user's objective. |
-| Monthly | Reassess all eight capabilities against the agreed maturity goals. Review environment drift, available tools and sources, and relevant upstream Red Pill changes. Share a short assessment and ask where the system helped, where the user still had to steer, and which gap matters most. Use feedback to retain, adjust or retire routines. |
+| Every run | Read the last result, current priorities, open commitments and any new survey replies. Check for overdue or failed tasks, stale handoffs, blockers and material changes. Verify critical access when needed for today's work. Complete or advance one valuable action within scope, or record the decision that blocks it. Leave a short private result. |
+| Weekly | Reconcile work and delegated results. Sample ordinary sessions as well as scheduled runs for missed opportunities or repeated corrections. Update durable learning and test one relevant countermeasure if warranted. Compare progress with the user's objective. Deliver the [weekly user survey](user-feedback.md#weekly-user-survey) on the agreed schedule and report follow-through on prior feedback. |
+| Monthly | Reassess all eight capabilities against the agreed maturity goals. Review environment drift, available tools and sources, and relevant upstream Red Pill changes. Use the results and weekly survey replies to retain, adjust or retire routines. |
 | After material change or failure | Recheck affected capabilities at the next run or sooner if the user needs the result. Check changes in model, harness, workspace, instructions, credentials, connectors, permissions or schedules. Record which behavior worked again and which remains blocked. |
 
 ### Coverage across the kernel
@@ -42,21 +42,23 @@ Reuse the [calibration record](../templates/calibration-record.md) or the user's
 ## Run one pilot
 
 1. Choose the profile or workspace and one current objective that will guide the job's priorities. Capture a recent example of friction and agree on what improvement would look like.
-2. Agree on the schedule and review date, the worker and workspace, the source and revision of the kernel, the minimum inputs, the allowed actions and costs, and where results should go. Start with read-only probes and authority to update the approved private operating record. List any additional reversible actions the user authorizes, such as updating an agreed handoff or resuming a known-safe internal task. Ask before changing schedules, governing instructions, configurations, permissions, spending or external commitments.
-3. With the user's approval, rehearse the task in the intended execution context and check the actual reads, probes and result destination. Verify the first unattended run from scheduler history and the delivered result. When the job is blocked, record the missing prerequisite in the approved result location if reachable. Otherwise check the scheduler's run history from the review. See [evaluation criteria](../../evals/README.md#evaluate-scheduled-work-and-interactive-transfer).
+2. Agree on the schedule and review date, the worker and workspace, the source and revision of the kernel, the minimum inputs, the allowed actions and costs, and where results should go. Set the survey day, private channel and reply path at the same time. Start with read-only probes and authority to update the approved private operating record. List any additional reversible actions the user authorizes, such as updating an agreed handoff or resuming a known-safe internal task. Ask before changing schedules, governing instructions, configurations, permissions, spending or external commitments.
+3. With the user's approval, rehearse the task in the intended execution context and check the actual reads, probes and result destination. Verify the first unattended run and first survey delivery from scheduler history and actual output. After a reply, verify that a subsequent run can use it. When the job is blocked, record the missing prerequisite in the approved result location if reachable. Otherwise check the scheduler's run history from the review. See [evaluation criteria](../../evals/README.md#evaluate-scheduled-work-and-interactive-transfer).
 4. At the review date, use evidence from the run and the user's feedback to keep, revise or pause the routine. Split work into another schedule only when a different cadence, worker, or authority boundary would help.
 
 ### Starter task
 
 Save the following task with the agreed details filled in and a copy of, or a verified path to, the schedule and coverage tables above.
 
-> Run AI system administration for [profile, workspace and execution context] in support of [current objective]. Use [kernel and scheduled operation guide at the agreed revision], [approved inputs] and [private operating record]. Work within [allowed actions and cost]. Deliver results to [private destination] and surface decisions only through [approved review channel].
+> Run the Red Pill operating routine for [profile, workspace and execution context] in support of [current objective]. Use [kernel, scheduled operation guide and user feedback guide at the agreed revision], [approved inputs] and [private operating record]. Work within [allowed actions and cost]. Deliver results to [private destination] and surface decisions only through [approved review channel].
 >
 > On the first run, establish the environment and capability baseline. On later runs, check the last result, run history, priorities and open work. Follow the schedule and coverage tables, using review dates in the operating record to determine which checks are due. Recheck affected capabilities when a change or failure is evident.
 >
 > Choose one useful action you can take within scope and verify the result. Where a recurring gap warrants a test, consult [countermeasure record]. If an action requires more authority, record what decision is needed and continue with any useful work already authorized.
 >
-> Record the trigger and run date, action and evidence, blocked or unverified checks, and the next review or decision. Carry open findings forward without duplicating them. At the agreed review, summarize changes and ask for the feedback still needed. Keep quiet runs in the private record.
+> Deliver the user survey on [weekly schedule] via [approved private survey channel] if this job owns delivery. Read replies through [approved reply path]. Pick one improvement from the feedback, act within scope or surface the decision needed, and report what happened at the next survey or sooner when useful.
+>
+> Record the trigger and run date, action and evidence, blocked or unverified checks, and the next review or decision. Carry open findings forward without duplicating them. Keep quiet runs in the private record.
 
 Keep the first pilot review outside the job itself. Check scheduler history there so a job that never fires or cannot deliver is visible.
 

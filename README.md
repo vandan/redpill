@@ -4,7 +4,7 @@
 
 Red Pill helps you adapt an AI agent around your goals, working preferences and authority. It helps surface defaults that matter, such as tools favoring their own ecosystem, fresh sessions losing project context, or an agent waiting for direction when you wanted it to take initiative.
 
-Red Pill is an experimental operating specification for an agent you already use. Start with a guided review or go straight to tailoring. For ongoing use, start with one scheduled AI system administration job when your harness and permissions support it. Give it a real objective so it can prioritize what to check, maintain and advance.
+Red Pill is an experimental operating specification for an agent you already use. Start with a guided review or go straight to tailoring. For ongoing use, start with the scheduled **Red Pill operating routine** and a weekly user survey. The routine advances a real objective and develops the agent system that supports it. The survey gives you a regular way to tell it where it helped and where it fell short.
 
 ## Objectives
 
@@ -36,9 +36,9 @@ The guided review uses safe checks your environment supports to show what alread
 
 Once you have identified a recurring problem or objective, continue in the same chat:
 
-> Help me pilot Red Pill’s AI system administration job for one profile or workspace. Read the scheduled operation guide. Use an objective we’ve identified to prioritize the work. Check the scheduler and worker access. Draft the job, its authority and cadence, where results will appear, and how we’ll verify the first unattended run. Wait for my approval before saving or scheduling anything.
+> Help me pilot the Red Pill operating routine for one profile or workspace. Read the scheduled operation and user feedback guides. Use an objective we’ve identified to prioritize the work. Check the scheduler and worker access. Draft the routine and weekly survey, including their cadence, authority, private delivery and reply path, and how we’ll verify them. Wait for my approval before saving or scheduling anything.
 
-The [scheduled operation guide](defaults/protocols/scheduled-operation.md#what-to-schedule) defines what to check each run, what to review weekly and monthly, and what evidence to retain across all eight kernel capabilities. One job maintains the baseline, follows through on agreed work, tests countermeasures and reviews outcomes with your feedback. A useful result can become a reusable workflow or, when ordinary sessions need it, a small project instruction backed by a fresh-session test.
+The [scheduled operation guide](defaults/protocols/scheduled-operation.md#what-to-schedule) defines the work across all eight kernel capabilities. The [weekly survey](defaults/protocols/user-feedback.md#weekly-user-survey) is part of initial setup. Red Pill brings it to you on the agreed day, records the feedback you choose to share, and follows up on one priority. A proven practice can become a reusable workflow or a small project instruction backed by a fresh-session test.
 
 ### Check that it works in a fresh session
 

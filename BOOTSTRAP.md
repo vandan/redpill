@@ -58,7 +58,7 @@ If the user chooses direct calibration, go to the [guided kickoff](#3-conduct-a-
 
 Determine how the enduring kernel will remain available across relevant sessions and execution environments.
 
-For ongoing proactive work, start with one [scheduled AI system administration job](defaults/protocols/scheduled-operation.md) when scheduling is supported and wanted. Use a current objective to prioritize action. Give the job explicit access to KERNEL.md and relevant operating records through its own configuration. If scheduling is unavailable or declined, use an existing review or run the routine on demand.
+For ongoing proactive work, start with the [Red Pill operating routine](defaults/protocols/scheduled-operation.md) when scheduling is supported and wanted. Use a current objective to prioritize action. Give the routine explicit access to KERNEL.md and relevant operating records through its own configuration. Set up the [weekly user survey](defaults/protocols/user-feedback.md#weekly-user-survey) alongside it, with an agreed day and private delivery and reply path. If scheduling is unavailable or declined, bring the survey to an existing weekly review and run the operating routine there or on demand.
 
 Use project or profile instructions when an agreed behavior needs to apply during ordinary sessions. Keep them concise and test the behavior on a representative fresh-session task before relying on it.
 
@@ -157,7 +157,7 @@ Record the source repository, the branch or release channel to follow, and the k
 
 Do not provision unnecessary infrastructure or activate recurring work without appropriate authorization.
 
-For a scheduled pilot, agree on the execution environment, inputs, private destination, cadence, success measure and review date. Use the [capability coverage and default schedule](defaults/protocols/scheduled-operation.md#what-to-schedule) to establish the first baseline and assign ongoing checks. Rehearse in the intended worker context, then verify the first unattended run before relying on the schedule.
+For a scheduled pilot, agree on the execution environment, inputs, private destination, cadence, success measure and review date. Use the [capability coverage and default schedule](defaults/protocols/scheduled-operation.md#what-to-schedule) to establish the first baseline and assign ongoing checks. Rehearse in the intended worker context, then verify the first unattended run, the survey's delivery and the path a reply takes into subsequent work.
 
 ## 5. Deliver initial personalized value
 
